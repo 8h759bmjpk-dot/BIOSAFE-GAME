@@ -1,0 +1,11 @@
+{
+  "name": "BIOSAFE \u2014 Laboratory Safety Challenge",
+  "short_name": "BIOSAFE",
+  "description": "University-level interactive biosafety learning game.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f7fa",
+  "theme_color": "#102a43",
+  "icons": []
+}
